@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Liste Anniversaire / Noël</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Ma Liste</h1>
+  </header>
+
+  <main class="gallery">
+    <div class="product" onclick="openModal('img1.png', 'SSD stockage 1To', '44,99 €', 'https://www.cdiscount.com/informatique/ssd/disque-dur-ssd-crucial-p3-plus-1-to-pcie-4-0-nvme/f-10703-ct1000p3pssd8.html?idOffre=2157562366')">
+      <img src="img1.png" alt="Produit 1">
+      <h2>SSD stockage 1To</h2>
+    </div>
+
+    <div class="product" onclick="openModal('img2.png', 'Barette de RAM 2 x 32Go', '71,99 €', 'https://fr.aliexpress.com/item/1005007662829615.html')">
+      <img src="img2.png" alt="Produit 2">
+      <h2>Barette de RAM 2 x 32Go</h2>
+    </div>
+
+    <div class="product" onclick="openModal('img3.png', 'New Balance 408 pointure 44', '79,99 €', 'https://www.intersport.fr/')">
+      <img src="img3.png" alt="Produit 3">
+      <h2>New Balance 408 pointure 44</h2>
+    </div>
+
+    <div class="product" onclick="openModal('img4.png', 'Tondeuse', 'Prix non précisé', 'https://exemple.com/produit4')">
+      <img src="img4.png" alt="Produit 4">
+      <h2>Tondeuse</h2>
+    </div>
+
+    <div class="product" onclick="openModal('img5.png', 'Montre dans ce style', 'Prix non précisé', 'https://exemple.com/produit5')">
+      <img src="img5.png" alt="Produit 5">
+      <h2>Montre dans ce style</h2>
+    </div>
+  </main>
+
+  <!-- Fenêtre modale -->
+  <div class="modal" id="modal">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <div class="modal-content" id="modalContent"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
